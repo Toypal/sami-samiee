@@ -1,5 +1,3 @@
-# Sami Samiee
-
-Personal portfolio website: https://samisamiee.com
+# Website files
 
 Text, photos and films: all rights reserved.
