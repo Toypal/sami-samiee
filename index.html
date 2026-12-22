@@ -46,7 +46,7 @@ nav a{flex:none;text-decoration:none;height:50px;display:flex;align-items:center
 #proof i{width:44px;height:44px;border-radius:4px;display:block}
 @media(max-width:760px){#proof{grid-template-columns:1fr}#proof a{min-height:0}}
 </style>
-<section class="page" id="lens"><div class="in"><h2 class="big">What are you hiring for?</h2><p class="lead mut" style="margin-top:16px">Pick one and see the closest evidence first.</p>
+<section class="page" id="lens"><div class="in"><h2 class="big">I turn ideas into companies.</h2><p class="lead mut" style="margin-top:16px">Build, lead, partner, grow. Here is some of what that looked like.</p>
 <div class="row" id="roles"></div><ul id="proof" aria-live="polite"></ul></div></section>
 
 <style>
@@ -173,14 +173,14 @@ addEventListener('scroll',mark,{passive:true});mark();
 // chapter drawings: the crew works its way through the parked cars
 const TINT={toypal:'#e8554a',tekoto:'#4f8a55',yazilim:'#2f6bff',swpars:'#e2302b',nivad:'#e0a02c',kish:'#c79a3a',ares:'#3b93c9',education:'#5b7bb0',research:'#8a72cf'};
 $('#park').innerHTML=Shapes.cars(3,6);{const c=$$('#park .car');let n=still?11:0,on=0;const go=()=>c.forEach((x,i)=>x.classList.toggle('lit',i<n));go();new IntersectionObserver(e=>on=e[0].isIntersecting).observe($('#yazilim'));if(!still)setInterval(()=>{if(on){n=n>c.length+3?0:n+1;go()}},420)}
-// hiring lens
+// what he does
 const RO={
-"Founder’s office":[['kish','Led 120+ people across three companies, directing investment and cash flow.','Nivad Barzan, Kish Spanta, Science & Wealth of Pars'],['toypal','Designed, patented and launched an AI-powered IoT device, from concept to manufacturing.','ToyPal'],['swpars','Recruited the executive team and set up marketing and business intelligence.','Science & Wealth of Pars']],
-"Venture building":[['yazilim','Spotted dense, parked demand, built the apps and won paying subscribers.','Tekoto Yazilim'],['tekoto','400+ leads at about £0.80 each before the first stock arrives.','Tekoto'],['toypal','350+ interviews turned into the ToyPal 2 design.','ToyPal']],
-"Partnerships":[['swpars','Operator agreements covering over 90% of Iran’s mobile market.','Science & Wealth of Pars'],['ares','A majority-owned joint venture with ARES Shipyard in Turkey.','Ares Spanta Marine'],['toypal','A 24-month technology transfer and licence agreement covering six Asian markets.','ToyPal']],
-"Growth and markets":[['nivad','Annual exports from US$0.7m to US$30m in five years.','Nivad Barzan'],['swpars','About 100,000 downloads and 10,000 subscribers for one quiz app.','Science & Wealth of Pars'],['tekoto','Paid campaigns bringing leads at about £0.80 each.','Tekoto']]};
+"Build":[['yazilim','Spotted dense, parked demand, built the apps and won paying subscribers.','Tekoto Yazilim'],['tekoto','400+ leads at about £0.80 each before the first stock arrives.','Tekoto'],['toypal','350+ interviews turned into the ToyPal 2 design.','ToyPal']],
+"Lead":[['kish','Led 120+ people across three companies, directing investment and cash flow.','Nivad Barzan, Kish Spanta, Science & Wealth of Pars'],['toypal','Designed, patented and launched an AI-powered IoT device, from concept to manufacturing.','ToyPal'],['swpars','Recruited the executive team and set up marketing and business intelligence.','Science & Wealth of Pars']],
+"Partner":[['swpars','Operator agreements covering over 90% of Iran’s mobile market.','Science & Wealth of Pars'],['ares','A majority-owned joint venture with ARES Shipyard in Turkey.','Ares Spanta Marine'],['toypal','A 24-month technology transfer and licence agreement covering six Asian markets.','ToyPal']],
+"Grow":[['nivad','Annual exports from US$0.7m to US$30m in five years.','Nivad Barzan'],['swpars','About 100,000 downloads and 10,000 subscribers for one quiz app.','Science & Wealth of Pars'],['tekoto','Paid campaigns bringing leads at about £0.80 each.','Tekoto']]};
 const lens=k=>{$('#roles').innerHTML=Object.keys(RO).map(r=>`<button class="pill" aria-pressed="${r===k}">${r}</button>`).join('');$('#proof').innerHTML=RO[k].map(p=>`<li><a href="#${p[0]}"><i style="display:none"></i><b>${p[1]}</b><span>${p[2].replace('&','&amp;')}</span></a></li>`).join('')};
-$('#roles').onclick=e=>{const b=e.target.closest('button');if(b){const k=b.textContent;lens(k);$$('#roles button').find(x=>x.textContent===k).focus()}};lens("Founder’s office");
+$('#roles').onclick=e=>{const b=e.target.closest('button');if(b){const k=b.textContent;lens(k);$$('#roles button').find(x=>x.textContent===k).focus()}};lens("Build");
 // device spin
 const sc=$('#spin canvas').getContext('2d'),im=new Image,tr=$('#turn');let f=0,dr=null,an=0;const show=v=>{f=((v%40)+40)%40;const k=Math.round(f)%40;sc.clearRect(0,0,880,880);sc.drawImage(im,k%8*440,(k/8|0)*440,440,440,90,70,700,700);tr.value=k};
 im.onload=()=>show(0);im.src='img/spin.webp';tr.oninput=()=>show(+tr.value);
