@@ -35,11 +35,12 @@ nav a{flex:none;text-decoration:none;height:50px;display:flex;align-items:center
 @media(max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.shelf{grid-template-columns:1fr 1.5fr .75fr;row-gap:0}.shelf a:nth-child(n+4),.tags span:nth-child(n+4){display:none}.tags{grid-template-columns:1fr 1.5fr .75fr;font-size:12px}}
 </style>
 <nav aria-label="Chapters" id="nav"></nav>
-<header id="top"><h1>Sami Samiee</h1><p class="lead" style="max-width:26em">Founder and operator. 15+ years building products, partnerships and markets.</p>
+<header id="top"><div class="fr"><div><h1>Sami Samiee</h1><p class="lead" style="max-width:24em">Founder and operator. 15+ years building products, partnerships and markets.</p></div><img src="img/sami.jpg" alt="Sami Samiee smiling, arms folded, in a dark jacket"></div>
 <div class="nums" style="margin-top:auto;border-top:3px solid var(--ink);padding-top:24px"><div><b>AI + IoT device</b><span>ToyPal: designed, patented and launched</span></div><div><b>US$0.7m to 30m</b><span>annual exports, 2012 to 2017</span></div><div><b>Seven-figure</b><span>personal exit as co-founder</span></div><div><b>120+</b><span>people across three companies</span></div></div>
 </header>
 
 <style>
+#top .fr{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,5vw,80px)}#top .fr>div{display:flex;flex-direction:column;justify-content:space-between;gap:28px}#top .fr h1{font-size:clamp(64px,min(13.2vw,25vh),230px)}#top .fr img{display:block;height:min(clamp(340px,calc(100svh - 252px),700px),46vw);aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:4px}@media(max-width:760px){#top .fr{grid-template-columns:1fr}#top .fr h1{font-size:25vw}#top .fr img{width:100%;height:auto}}
 #lens .row{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 44px}.pill{border:1.5px solid var(--ink);background:none;border-radius:6px;padding:10px 18px;min-height:46px;font-weight:600}.pill[aria-pressed=true],.pill[aria-selected=true]{background:var(--ink);color:#fff}.pill:hover{background:#111a3614}.pill[aria-pressed=true]:hover,.pill[aria-selected=true]:hover{background:var(--ink)}
 #proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;padding:0}#proof a{display:flex;flex-direction:column;gap:26px;justify-content:space-between;height:100%;min-height:230px;padding:24px;border-radius:4px;background:var(--card);text-decoration:none;transition:transform .3s}#proof a:hover{transform:translateY(-5px)}#proof b{font-size:clamp(21px,2vw,27px);font-weight:600;letter-spacing:-.02em;line-height:1.18}#proof span{font-size:15px;color:var(--mut)}
 #proof i{width:44px;height:44px;border-radius:4px;display:block}
